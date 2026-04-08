@@ -1,0 +1,10 @@
+streamlit
+httpx
+tenacity
+pydantic
+pydantic-settings
+python-dotenv
+pyyaml
+feedparser
+pandas
+nest-asyncio
