@@ -1,0 +1,21 @@
+search_params:
+  github:
+    queries: ["solana", "anchor", "rust-bpf"]
+    days_back: 14
+    min_stars: 5
+    max_readme_chars: 1000
+    max_results: 15
+  news:
+    symbols: ["SOL"]
+    filter: "hot" # rising, hot, bullish, bearsh, important
+    limit: 20
+
+llm_params:
+  model: "gemini-1.5-pro"
+  fallback_model: "gemini-1.5-flash"
+  temperature: 0.1
+  max_output_tokens: 2048
+
+ui_params:
+  title: "Solana Narrative & Ideas Generator"
+  theme: "dark"
