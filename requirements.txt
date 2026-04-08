@@ -8,3 +8,5 @@ pyyaml
 feedparser
 pandas
 nest-asyncio
+langchain-google-genai
+langchain-core
